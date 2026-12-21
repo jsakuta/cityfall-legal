@@ -55,6 +55,9 @@ body {
   line-break: strict;
 }
 
+/* 日本語は語の途中で折らない。折ってよい文節の切れ目は、HTML に <wbr> で入れてある（BudouX で判定） */
+html[lang="ja"] body { word-break: keep-all; }
+
 ::selection { background: rgba(194, 65, 12, .16); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 

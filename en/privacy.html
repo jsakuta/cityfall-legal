@@ -65,19 +65,19 @@
 
 <h3>Automatically collected</h3>
 <ul>
-<li><b>IP address and device type (User-Agent)</b>: retained briefly in Cloudflare's logs on each city-data download and leaderboard request</li>
-<li><b>Connection identifier</b> (when submitting to the leaderboard, reporting, or sending usage data): the App's server does not store the IP address itself. It mixes the IP address (the upper 64 bits for IPv6) with a secret value and the current date (UTC), hashes it one-way (SHA-256), and uses only the first 24 characters to stop rapid repeated submissions and to count reports from the same connection on the same day as one. Because the date is mixed in, the same person cannot be followed across days</li>
-<li><b>Advertising information</b>: device information (model, OS version, screen size, network type) and IP address are sent to Google AdMob to serve ads</li>
-<li><b>Purchase status</b>: records of purchases of Premium, Lite and the former No-ads plan (product, purchase and renewal dates, transaction ID), an anonymous user ID that RevenueCat creates inside the App, and device type, OS version, app version and IP address are sent to RevenueCat. Even if you have never bought anything, the anonymous user ID and device information are sent at launch so the App can check whether a purchase exists</li>
+<li><b>IP address and device type (User-Agent)</b>: retained briefly in Cloudflare's logs on each city-data download and leaderboard request.</li>
+<li><b>Connection identifier</b> (when submitting to the leaderboard, reporting, or sending usage data): the App's server does not store the IP address itself. It mixes the IP address (the upper 64 bits for IPv6) with a secret value and the current date (UTC), hashes it one-way (SHA-256), and uses only the first 24 characters to stop rapid repeated submissions and to count reports from the same connection on the same day as one. Because the date is mixed in, the same person cannot be followed across days.</li>
+<li><b>Advertising information</b>: device information (model, OS version, screen size, network type) and IP address are sent to Google AdMob to serve ads.</li>
+<li><b>Purchase status</b>: records of purchases of Premium, Lite and the former No-ads plan (product, purchase and renewal dates, transaction ID), an anonymous user ID that RevenueCat creates inside the App, and device type, OS version, app version and IP address are sent to RevenueCat. Even if you have never bought anything, the anonymous user ID and device information are sent at launch so the App can check whether a purchase exists.</li>
 </ul>
 
 <h3>Web version (no longer available)</h3>
 <p>The web version played in a browser (https://cityfall-game.pages.dev/play/) was taken down on 27 November 2026. That address now forwards to the App’s page on the App Store. Information sent from the web version while it was available is handled as follows.</p>
 <ul>
-<li><b>Leaderboard records</b>: records sent from the web version (the same items listed under “Sent together with a leaderboard submission”) are stored separately from the iOS app’s rankings. Retention and deletion requests are the same as for the iOS app</li>
-<li><b>Usage data</b>: usage data sent after you chose “Send” in the first-time prompt (marked with the build type “web”) is kept for the same period as the iOS app’s usage data and then deleted</li>
-<li><b>Stored in your browser</b>: settings, play history and downloaded city data remain in your browser’s storage (localStorage and Cache Storage) and are not transmitted. Clearing the site data in your browser deletes them</li>
-<li><b>Ads and purchases</b>: the web version showed no ads and offered no purchases. Nothing was sent to Google AdMob, RevenueCat or Apple</li>
+<li><b>Leaderboard records</b>: records sent from the web version (the same items listed under “Sent together with a leaderboard submission”) are stored separately from the iOS app’s rankings. Retention and deletion requests are the same as for the iOS app.</li>
+<li><b>Usage data</b>: usage data sent after you chose “Send” in the first-time prompt (marked with the build type “web”) is kept for the same period as the iOS app’s usage data and then deleted.</li>
+<li><b>Stored in your browser</b>: settings, play history and downloaded city data remain in your browser’s storage (localStorage and Cache Storage) and are not transmitted. Clearing the site data in your browser deletes them.</li>
+<li><b>Ads and purchases</b>: the web version showed no ads and offered no purchases. Nothing was sent to Google AdMob, RevenueCat or Apple.</li>
 </ul>
 
 <h3>Contact form</h3>
@@ -108,53 +108,53 @@
 
 <h3>Cloudflare (leaderboard storage, city data delivery)</h3>
 <ul>
-<li>Provider: Cloudflare, Inc. (United States)</li>
-<li><b>Role: processor.</b> Cloudflare stores and delivers the data on the operator's behalf and does not use it for its own purposes, so it is not a third party (GDPR Art. 4(10)); under Japan's Act on the Protection of Personal Information this storage is likewise not a provision to a third party</li>
-<li>Data sent: user-provided information, data sent with a submission, usage data, and IP address / device type / connection identifier</li>
-<li>Purpose: storing leaderboard records and usage data, city data delivery</li>
-<li><b>Storage location: Asia-Pacific (APAC) region.</b> A specific country cannot be selected, so data may be stored outside Japan within the Asia-Pacific region</li>
-<li>Privacy policy: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a></li>
+<li>Provider: Cloudflare, Inc. (United States).</li>
+<li><b>Role: processor.</b> Cloudflare stores and delivers the data on the operator's behalf and does not use it for its own purposes, so it is not a third party (GDPR Art. 4(10)); under Japan's Act on the Protection of Personal Information this storage is likewise not a provision to a third party.</li>
+<li>Data sent: user-provided information, data sent with a submission, usage data, and IP address / device type / connection identifier.</li>
+<li>Purpose: storing leaderboard records and usage data, city data delivery.</li>
+<li><b>Storage location: Asia-Pacific (APAC) region.</b> A specific country cannot be selected, so data may be stored outside Japan within the Asia-Pacific region.</li>
+<li>Privacy policy: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a>.</li>
 </ul>
 
 <h3>Google AdMob (advertising)</h3>
 <ul>
-<li>Provider: Google LLC (United States)</li>
-<li>Data sent: the advertising information listed above</li>
-<li>Purpose: serving ads, measuring ad performance, detecting invalid clicks</li>
-<li>Privacy policy: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> / <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+<li>Provider: Google LLC (United States).</li>
+<li>Data sent: the advertising information listed above.</li>
+<li>Purpose: serving ads, measuring ad performance, detecting invalid clicks.</li>
+<li>Privacy policy: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> / <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
 </ul>
 
 <h3>RevenueCat (purchase status)</h3>
 <ul>
-<li>Provider: RevenueCat, Inc. (United States)</li>
-<li><b>Role: processor.</b> RevenueCat manages purchase status on the operator's behalf and does not use it for its own purposes (GDPR Art. 4(8)); under Japan's Act on the Protection of Personal Information this is an entrustment, not a provision to a third party</li>
-<li>Data sent: the purchase status listed above</li>
-<li>Purpose: determining whether Premium, Lite or the former No-ads plan is active, restoring purchases</li>
-<li>Privacy policy: <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a></li>
+<li>Provider: RevenueCat, Inc. (United States).</li>
+<li><b>Role: processor.</b> RevenueCat manages purchase status on the operator's behalf and does not use it for its own purposes (GDPR Art. 4(8)); under Japan's Act on the Protection of Personal Information this is an entrustment, not a provision to a third party.</li>
+<li>Data sent: the purchase status listed above.</li>
+<li>Purpose: determining whether Premium, Lite or the former No-ads plan is active, restoring purchases.</li>
+<li>Privacy policy: <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a>.</li>
 </ul>
 
 <h3>Apple (purchases, ad attribution)</h3>
 <ul>
-<li>Provider: Apple Inc. (United States)</li>
-<li>Data sent: information needed to process purchases (payment details are handled by Apple and never reach the operator), anonymous SKAdNetwork attribution</li>
-<li>Purpose: selling Premium (yearly, monthly or one-time), Lite (one-time) and the former No-ads plan and verifying purchase status, privacy-preserving ad attribution</li>
-<li>Privacy policy: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
+<li>Provider: Apple Inc. (United States).</li>
+<li>Data sent: information needed to process purchases (payment details are handled by Apple and never reach the operator), anonymous SKAdNetwork attribution.</li>
+<li>Purpose: selling Premium (yearly, monthly or one-time), Lite (one-time) and the former No-ads plan and verifying purchase status, privacy-preserving ad attribution.</li>
+<li>Privacy policy: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</li>
 </ul>
 <h3>Google (contact form)</h3>
 <ul>
-<li>Provider: Google LLC (United States)</li>
-<li>Data sent: what you write in the contact form and your reply email address (only if you use the form)</li>
-<li>Purpose: receiving and replying to inquiries</li>
-<li>Privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+<li>Provider: Google LLC (United States).</li>
+<li>Data sent: what you write in the contact form and your reply email address (only if you use the form).</li>
+<li>Purpose: receiving and replying to inquiries.</li>
+<li>Privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
 </ul>
 <p class="note">No other disclosure is made, except the minimum required by law (for example a request from police or a court). The operator does not sell the information it receives.</p>
 
 <h2>Cookies and Tracking</h2>
 <ul>
-<li>The App <b>does not use cookies</b> (it is a mobile app; the discontinued web version did not use cookies either)</li>
-<li>It does not request App Tracking Transparency, so <b>the IDFA is neither collected nor sent to AdMob</b>. Only non-personalized ads are requested</li>
-<li>Users in the EU/EEA, UK and Switzerland see the <b>User Messaging Platform (UMP) consent form before the first ad</b>. You can change your choice under Account → Ad settings in the App</li>
-<li>Apple's SKAdNetwork ad attribution does not identify you</li>
+<li>The App <b>does not use cookies</b> (it is a mobile app; the discontinued web version did not use cookies either).</li>
+<li>It does not request App Tracking Transparency, so <b>the IDFA is neither collected nor sent to AdMob</b>. Only non-personalized ads are requested.</li>
+<li>Users in the EU/EEA, UK and Switzerland see the <b>User Messaging Platform (UMP) consent form before the first ad</b>. You can change your choice under Account → Ad settings in the App.</li>
+<li>Apple's SKAdNetwork ad attribution does not identify you.</li>
 </ul>
 
 <h2>Retention</h2>
@@ -172,10 +172,10 @@
 
 <h2>Security</h2>
 <ul>
-<li>All traffic is encrypted with TLS (HTTPS)</li>
-<li>Devices never write to the database directly; the server checks each submission against a theoretical maximum and the distribution before recording it</li>
-<li>Rate limits: leaderboard submissions are limited to 30 per minute and 300 per hour from one connection, and 3 per minute from one device; reports to 20 per minute and 120 per hour from one connection, and 5 per day from one device; usage data: the App sends at most 12 times per day per device, and the server accepts 6 per minute and 20 per hour from one connection (each request up to 8 KB). Counting uses clock-aligned minutes and hours, so slightly more can arrive in a short time around a boundary. The connection is counted by the identifier above, and the device by its accepted records</li>
-<li>There are no accounts, so no passwords are stored</li>
+<li>All traffic is encrypted with TLS (HTTPS).</li>
+<li>Devices never write to the database directly; the server checks each submission against a theoretical maximum and the distribution before recording it.</li>
+<li>Rate limits: leaderboard submissions are limited to 30 per minute and 300 per hour from one connection, and 3 per minute from one device; reports to 20 per minute and 120 per hour from one connection, and 5 per day from one device; usage data: the App sends at most 12 times per day per device, and the server accepts 6 per minute and 20 per hour from one connection (each request up to 8 KB). Counting uses clock-aligned minutes and hours, so slightly more can arrive in a short time around a boundary. The connection is counted by the identifier above, and the device by its accepted records.</li>
+<li>There are no accounts, so no passwords are stored.</li>
 </ul>
 
 <h2>Your Rights</h2>
