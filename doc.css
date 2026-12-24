@@ -260,6 +260,12 @@ hr { border: none; height: 1px; background: var(--line); margin: 3.4em 0; }
 /* --- 狭い画面 -------------------------------------------------------------- */
 @media (max-width: 560px) {
   html { font-size: 16px; }
+  /* 上部のメニュー。日本語は4つ並ぶと画面より広くなるので、字と余白を詰め、それでも入らない幅では折る */
+  .site-header__inner { padding-left: 1.1em; padding-right: 1.1em; gap: .5em 1em; }
+  .nav { gap: .3em 1em; }
+  .nav__sep { display: none; }
+  .nav__group--docs { flex-wrap: wrap; border-radius: 18px; }
+  .nav__tab { padding: .42em .6em; font-size: .75rem; }
   .layout { padding-left: 1.1em; padding-right: 1.1em; }
   /* 2 列の表は見出しの列を折り返させる（「商品代金以外の必要料金」を 1 行に保つと
      表そのものが画面より広くなり、右端が切れる） */
@@ -290,3 +296,6 @@ hr { border: none; height: 1px; background: var(--line); margin: 3.4em 0; }
   table { box-shadow: none; }
   .doc-body h2 { break-after: avoid; }
 }
+
+/* iPhone mini・SE など（幅375）でも、日本語の4つを1行に収める */
+@media (max-width: 385px) { .nav__group--docs { gap: 0; } .nav__tab { padding-left: .42em; padding-right: .42em; } }
