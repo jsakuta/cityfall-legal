@@ -31,7 +31,7 @@
 <p class="doc-eyebrow"><span class="doc-eyebrow__dot" aria-hidden="true"></span>CITYFALL · LEGAL</p>
 <h1 class="doc-title">Privacy Policy</h1>
 <p class="doc-subtitle">How the iOS app “CITYFALL” (the “App”) collects and handles your information. Records sent from the discontinued web version are also handled under this policy.</p>
-<div class="doc-meta"><div class="doc-meta__item"><span class="doc-meta__label">LAST UPDATED</span><span class="doc-meta__value">25 December 2026</span></div></div>
+<div class="doc-meta"><div class="doc-meta__item"><span class="doc-meta__label">LAST UPDATED</span><span class="doc-meta__value">28 December 2026</span></div></div>
 </header>
 <div class="doc-body doc-section">
 <h2>Data Controller</h2>
@@ -68,6 +68,7 @@
 <li><b>IP address and device type (User-Agent)</b>: retained briefly in Cloudflare's logs on each city-data download and leaderboard request.</li>
 <li><b>Connection identifier</b> (when submitting to the leaderboard, reporting, or sending usage data): the App's server does not store the IP address itself. It mixes the IP address (the upper 64 bits for IPv6) with a secret value and the current date (UTC), hashes it one-way (SHA-256), and uses only the first 24 characters to stop rapid repeated submissions and to count reports from the same connection on the same day as one. Because the date is mixed in, the same person cannot be followed across days.</li>
 <li><b>Advertising information</b>: device information (model, OS version, screen size, network type) and IP address are sent to Google AdMob to serve ads.</li>
+<li><b>Age range</b>: where the law requires apps to check a user's age (for example, in some U.S. states), the App receives only an age range (under 13, 13–17, or 18 and over) from Apple's Declared Age Range feature at launch. The App does not receive a date of birth or exact age. This age range is stored only on your device and is not sent to the operator's servers.</li>
 <li><b>Purchase status</b>: records of purchases of Premium, Lite and the former No-ads plan (product, purchase and renewal dates, transaction ID), an anonymous user ID that RevenueCat creates inside the App, and device type, OS version, app version and IP address are sent to RevenueCat. Even if you have never bought anything, the anonymous user ID and device information are sent at launch so the App can check whether a purchase exists.</li>
 </ul>
 
@@ -102,6 +103,7 @@
 <tr><td data-l="Data">Contact form messages and reply email address</td><td data-l="Purpose">Replying to and handling your inquiry (not used for anything else)</td><td data-l="Legal basis">Legitimate interests (Art. 6(1)(f)) — answering the inquiry you send</td></tr>
 <tr><td data-l="Data">Usage data</td><td data-l="Purpose">Counting how the App is played (how far people get, where they stop, and where the App ends unexpectedly) to improve it</td><td data-l="Legal basis">Consent (Art. 6(1)(a)) — asked once in the App before anything is sent. You can withdraw it at any time with the in-app "Send usage data" setting</td></tr>
 <tr><td data-l="Data">Advertising information</td><td data-l="Purpose">Serving and measuring ads</td><td data-l="Legal basis">Consent (Art. 6(1)(a)) — collected through the UMP consent form in the EU/EEA, UK and Switzerland</td></tr>
+<tr><td data-l="Data">Age range</td><td data-l="Purpose">Age-appropriate handling (see “Children”)</td><td data-l="Legal basis">Legitimate interests (Art. 6(1)(f)) — following laws that protect minors</td></tr>
 </table>
 <p class="note">The App does not carry out automated decision-making producing legal or similarly significant effects.</p>
 
@@ -120,7 +122,7 @@
 <h3>Google AdMob (advertising)</h3>
 <ul>
 <li>Provider: Google LLC (United States).</li>
-<li>Data sent: the advertising information listed above.</li>
+<li>Data sent: the advertising information listed above. If the age range is under 13 or 13–17, ad requests also ask Google to apply the treatment appropriate for that range.</li>
 <li>Purpose: serving ads, measuring ad performance, detecting invalid clicks.</li>
 <li>Privacy policy: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> / <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
 </ul>
@@ -164,6 +166,7 @@
 <tr><td>Leaderboard records (name, run record, device ID, badges) and reports</td><td>For as long as the App's service runs; deleted on request after confirmation</td></tr>
 <tr><td>Replay logs (not sent in the current version; applies once introduced)</td><td>Deleted at the weekly close (Mondays 00:00 JST) for records outside the weekly and all-time top 20</td></tr>
 <tr><td>Usage data</td><td>Deleted 90 days after it is received; deleted data may remain in the database's restore records for up to 30 days</td></tr>
+<tr><td>Age range (on your device only)</td><td>Until you delete the App from your device; replaced whenever a new age range is received</td></tr>
 <tr><td>Connection identifier</td><td>For submission counting: deleted within about one hour after the one-minute and one-hour periods end. Attached to reports: deleted after 2 days. In both cases, deleted data may remain in the database's restore records for up to 30 days</td></tr>
 <tr><td>Connection logs (Cloudflare)</td><td>Per Cloudflare's short retention period</td></tr>
 <tr><td>Advertising data (held by AdMob)</td><td>Per Google's terms</td></tr>
@@ -188,7 +191,16 @@
 </table>
 
 <h2>Children</h2>
-<p>The App is not made for children. We do not knowingly collect personal information from anyone under 13 (or the age of digital consent in your country). If a parent or guardian believes such information has been submitted, contact us and it will be deleted promptly.</p>
+<p>The App is not intended for children. Except for the information described below that is needed for the App to communicate, we do not knowingly collect personal information from anyone under 13 (or the age of digital consent in your country).</p>
+<p>Starting in version 1.17.0, if the age range described above indicates that the user is under 13:</p>
+<ul>
+<li>The App does not send usage data, deletes any unsent records stored on the device, and does not show the usage data prompt.</li>
+<li>The App does not send a display name, run records, or the device ID to the leaderboard, and reporting other players' records is unavailable. The leaderboard can still be viewed.</li>
+<li>The App asks Google to treat ad requests as child-directed.</li>
+</ul>
+<p>Information needed to load the leaderboard and city data, serve ads, and verify purchases (such as IP address and device information, as listed under “Automatically collected”) is still sent for users under 13.</p>
+<p>If the age range is 13–17, the App asks Google to apply its treatment for teens to ad requests.</p>
+<p>If a parent or guardian believes a child's information has been submitted, please contact us using the contact form and we will delete it promptly.</p>
 
 <h2>International Transfers</h2>
 <p>Personal data is transferred to the Asia-Pacific region (Cloudflare storage) and to the United States (Cloudflare, Google, RevenueCat, Apple as companies). Transfers rely on the standard contractual clauses included in each provider's data processing agreement.</p>
